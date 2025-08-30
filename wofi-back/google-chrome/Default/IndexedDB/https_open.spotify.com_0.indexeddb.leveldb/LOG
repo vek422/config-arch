@@ -1,0 +1,21 @@
+2025/08/13-20:33:46.736 a782 Reusing MANIFEST /home/rose/.config/google-chrome/Default/IndexedDB/https_open.spotify.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/13-20:33:46.736 a782 Recovering log #6
+2025/08/13-20:33:46.738 a782 Reusing old log /home/rose/.config/google-chrome/Default/IndexedDB/https_open.spotify.com_0.indexeddb.leveldb/000006.log 
+2025/08/13-20:33:47.959 a784 Compacting 1@1 + 1@2 files
+2025/08/13-20:33:47.962 a784 Generated table #9@1: 23 keys, 117678 bytes
+2025/08/13-20:33:47.962 a784 Compacted 1@1 + 1@2 files => 117678 bytes
+2025/08/13-20:33:47.963 a784 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/08/13-21:19:08.723 a784 Level-0 table #11: started
+2025/08/13-21:19:08.728 a784 Level-0 table #11: 1530642 bytes OK
+2025/08/13-21:19:08.729 a784 Delete type=2 #5
+2025/08/13-21:19:08.729 a784 Delete type=0 #6
+2025/08/13-21:19:08.729 a784 Delete type=2 #7
+2025/08/13-21:19:08.731 a784 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2025/08/13-21:19:08.731 a784 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x02\x01 \x03\x00P\xdf\xbe?\x8ayB\x00\x01J\x00i\x00m\x00a\x00g\x00e\x00s\x00-\x00v\x001\x00|\x00h\x00t\x00t\x00p\x00s\x00:\x00/\x00/\x00i\x00.\x00s\x00c\x00d\x00n\x00.\x00c\x00o\x00/\x00i\x00m\x00a\x00g\x00e\x00/\x00a\x00b\x006\x007\x004\x002\x00d\x003\x000\x000\x000\x000\x005\x003\x00b\x007\x004\x00e\x007\x004\x004\x000\x00f\x000\x005\x002\x007\x002\x005\x00a\x00a\x004\x002\x003\x00c\x009\x007\x00f\x00d\x009' @ 10026 : 1
+2025/08/13-21:19:08.731 a784 Compacting 1@1 + 1@2 files
+2025/08/13-21:19:08.734 a784 Generated table #12@1: 766 keys, 67989 bytes
+2025/08/13-21:19:08.734 a784 Compacted 1@1 + 1@2 files => 67989 bytes
+2025/08/13-21:19:08.735 a784 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/08/13-21:19:08.735 a784 Delete type=2 #9
+2025/08/13-21:19:08.735 a784 Delete type=2 #11
+2025/08/13-21:19:08.736 a784 Manual compaction at level-1 from '\x00\x02\x01 \x03\x00P\xdf\xbe?\x8ayB\x00\x01J\x00i\x00m\x00a\x00g\x00e\x00s\x00-\x00v\x001\x00|\x00h\x00t\x00t\x00p\x00s\x00:\x00/\x00/\x00i\x00.\x00s\x00c\x00d\x00n\x00.\x00c\x00o\x00/\x00i\x00m\x00a\x00g\x00e\x00/\x00a\x00b\x006\x007\x004\x002\x00d\x003\x000\x000\x000\x000\x005\x003\x00b\x007\x004\x00e\x007\x004\x004\x000\x00f\x000\x005\x002\x007\x002\x005\x00a\x00a\x004\x002\x003\x00c\x009\x007\x00f\x00d\x009' @ 10026 : 1 .. (end); will stop at (end)

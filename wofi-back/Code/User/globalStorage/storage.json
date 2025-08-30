@@ -1,0 +1,114 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "546e0f28239bba609f73724212eee20f87ac91e24c2c76f30679264c0447cfa7",
+    "telemetry.devDeviceId": "d3d94dc0-2a2e-4a3c-8b86-2bff218c3ea9",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/rose/code/campus-commune-backend"
+            },
+            {
+                "folderUri": "file:///home/rose/.config/hypr"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 30,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/rose/code/campus-commune-client": "__default__profile__",
+            "file:///home/rose/.config/hypr": "__default__profile__",
+            "file:///home/rose/.tmp/hyprdots/hypr": "__default__profile__",
+            "file:///home/rose/code/campus-commune-backend": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/rose/.config/hypr",
+            "backupPath": "/home/rose/.config/Code/Backups/a7ba507a5889d2cd88c3fcb7b7e2f338",
+            "uiState": {
+                "mode": 1,
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 720,
+                "zoomLevel": -1
+            }
+        },
+        "openedWindows": []
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 36,
+            "activityBarWidth": 48,
+            "sideBarWidth": 170,
+            "auxiliarySideBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "userDataProfiles": [
+        {
+            "location": "4e5c0aa9",
+            "name": "CPP"
+        },
+        {
+            "location": "-32114173",
+            "name": "React"
+        },
+        {
+            "location": "555b727a",
+            "name": "Nodejs"
+        },
+        {
+            "location": "1a9fe6b7",
+            "name": "JS"
+        }
+    ],
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 170,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "d47bc66dc669f40aac36c75eb1ea03df": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "07a2a5ebdd9c4ba097240b83c43e5604": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "e61ee9090fe82ada656537970b690874": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                },
+                "05d00c8bba1d202bdc638c326c89d16c": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

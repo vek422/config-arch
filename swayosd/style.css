@@ -1,0 +1,39 @@
+window#osd {
+  border-radius: 8px;
+  border: none;
+  background: rgba(40, 42, 54, 0.8); /* Dracula bg */
+  padding: 6px; /* compact padding */
+  margin: 20px; /* keep it close to screen edge */
+  font-size: 12px; /* smaller text */
+}
+
+#container {
+  margin: 4px;
+}
+
+image,
+label {
+  color: #f8f8f2; /* Dracula fg */
+  font-size: 12px; /* small labels */
+}
+
+progressbar {
+  min-height: 4px; /* very slim bar */
+  border-radius: 4px;
+  background: transparent;
+  border: none;
+}
+
+trough {
+  min-height: inherit;
+  border-radius: inherit;
+  border: none;
+  background: rgba(248, 248, 242, 0.2); /* subtle track */
+}
+
+progress {
+  min-height: inherit;
+  border-radius: inherit;
+  border: none;
+  background: #bd93f9; /* Dracula purple */
+}

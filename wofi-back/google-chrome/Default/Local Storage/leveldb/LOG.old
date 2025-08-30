@@ -1,0 +1,6 @@
+2025/08/13-19:04:56.087 4 Reusing MANIFEST /home/rose/.config/google-chrome/Default/Local Storage/leveldb/MANIFEST-000001
+2025/08/13-19:04:56.093 4 Recovering log #3
+2025/08/13-19:04:56.093 4 Reusing old log /home/rose/.config/google-chrome/Default/Local Storage/leveldb/000003.log 
+2025/08/13-19:19:16.652 4 Level-0 table #5: started
+2025/08/13-19:19:16.660 4 Level-0 table #5: 34042 bytes OK
+2025/08/13-19:19:16.662 4 Delete type=0 #3
